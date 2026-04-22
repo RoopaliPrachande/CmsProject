@@ -17,7 +17,7 @@ import objectRepository.LoginPage;
 import objectRepository.OrganizationPage;
 import objectRepository.homepage;
 @Listeners(listenerImplementation1.class)
-public class CreateOrganization2 extends BaseClass1{
+public class CreateOrganization2Test extends BaseClass1{
 		@Test
 	public void creat1() throws EncryptedDocumentException, IOException {
 		homepage hp=new homepage(d);
